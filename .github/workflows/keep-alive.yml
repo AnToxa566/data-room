@@ -7,7 +7,7 @@ name: Keep Supabase Alive
 
 on:
   schedule:
-    - cron: '0 6 */5 * *' # 06:00 UTC, every 5 days
+    - cron: '*/5 * * * *' # Runs every 5 minutes
   workflow_dispatch:
 
 permissions:
